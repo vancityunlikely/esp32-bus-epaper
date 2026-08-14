@@ -74,6 +74,17 @@ cd firmware
 
 设备连上家中 Wi‑Fi 后，在设备上进入「设置」页，设备会启动局域网网页服务；用手机或电脑浏览器访问设备 IP，即可在线修改城市码、经纬度、时区与线路列表。保存后写入 NVS，下次刷新（或按设备确认键）即生效，无需重新烧录固件。
 
+## 发版
+
+打一个与固件版本号一致的 tag 并推送，GitHub Actions 会自动构建并发布 Release：
+
+```bash
+git tag v0.2.0
+git push origin v0.2.0
+```
+
+版本号在 `firmware/CMakeLists.txt` 的 `PROJECT_VER`；tag 必须是 `v<版本号>`（如 `v0.2.0`），否则构建会失败。产物会挂到该 tag 的 GitHub Release 上（含 `merged-binary.bin` 与 zip 包）。
+
 ## 泛化说明
 
 相比原项目，本版做了如下泛化：
