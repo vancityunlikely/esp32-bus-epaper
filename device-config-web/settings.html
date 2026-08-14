@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>公交屏设置</title>
+  </head>
+  <body>
+    <main class="eink-shell">
+      <section class="eink-panel">
+        <header class="eink-header">
+          <p class="eyebrow">BUS EPAPER</p>
+          <h1>公交到站配置</h1>
+        </header>
+
+        <label class="field">
+          <span>车来了城市码</span>
+          <input
+            id="city-id"
+            name="city-id"
+            autocomplete="off"
+            placeholder="如深圳 014"
+          />
+        </label>
+
+        <label class="field">
+          <span>纬度</span>
+          <input
+            id="latitude"
+            name="latitude"
+            inputmode="decimal"
+            autocomplete="off"
+            placeholder="如 22.522966"
+          />
+        </label>
+
+        <label class="field">
+          <span>经度</span>
+          <input
+            id="longitude"
+            name="longitude"
+            inputmode="decimal"
+            autocomplete="off"
+            placeholder="如 114.032806"
+          />
+        </label>
+
+        <label class="field">
+          <span>时区（Open-Meteo）</span>
+          <input
+            id="timezone"
+            name="timezone"
+            autocomplete="off"
+            placeholder="Asia/Shanghai"
+          />
+        </label>
+
+        <label class="field">
+          <span>POSIX 时区</span>
+          <input
+            id="tz-posix"
+            name="tz-posix"
+            autocomplete="off"
+            placeholder="CST-8"
+          />
+        </label>
+
+        <label class="field">
+          <span>线路（每行一条）</span>
+          <textarea
+            id="directions"
+            name="directions"
+            rows="9"
+            placeholder="线路名|方向|下一站|终点|线路ID|站点ID|站序"
+          ></textarea>
+          <p class="secondary-copy">字段用 | 分隔，顺序：线路名|方向|下一站|终点|线路ID|站点ID|站序</p>
+        </label>
+
+        <p id="hint" class="secondary-copy">正在读取配置...</p>
+        <button id="save" class="primary-button" type="button">保存配置</button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+    <script type="module" src="/src/settings.js"></script>
+  </body>
+</html>

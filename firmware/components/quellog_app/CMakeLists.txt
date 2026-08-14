@@ -1,0 +1,26 @@
+idf_component_register(
+    SRCS
+        "application.cc"
+        "application_context.cc"
+        "application_controls.cc"
+        "application_settings.cc"
+        "dashboard_data_provider.cc"
+        "device_api_settings.cc"
+        "settings_web_server.cc"
+        "transit_config.cc"
+    INCLUDE_DIRS
+        "include"
+    EMBED_TXTFILES
+        "${QUELLOG_WEB_UI_SETTINGS}"
+    REQUIRES
+        esp-tls
+        esp_http_client
+        esp_http_server
+        esp_timer
+        json
+        mbedtls
+        quellog_board
+        quellog_display
+        quellog_storage
+        quellog_ui
+)

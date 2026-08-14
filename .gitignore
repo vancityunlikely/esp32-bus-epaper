@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# ESP-IDF 构建产物
+firmware/build/
+firmware/sdkconfig
+firmware/sdkconfig.old
+firmware/managed_components/
+
+# device-config-web
+device-config-web/node_modules/
+device-config-web/dist/
+device-config-web/.npm-ci.stamp
+
+# Python
+__pycache__/
