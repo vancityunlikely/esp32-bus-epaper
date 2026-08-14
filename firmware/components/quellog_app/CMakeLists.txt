@@ -5,7 +5,6 @@ idf_component_register(
         "application_controls.cc"
         "application_settings.cc"
         "dashboard_data_provider.cc"
-        "device_api_settings.cc"
         "settings_web_server.cc"
         "transit_config.cc"
     INCLUDE_DIRS
